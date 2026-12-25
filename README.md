@@ -107,6 +107,35 @@ func main() {
 
 ---
 
+## 〔 Projects 〕
+
+**Auragika** · small apps built with Ruchika at [auragika.com](https://auragika.com/)
+
+| Project | What it is |
+|---|---|
+| [QuizClash](https://quizclash.auragika.com/) | Real-time quiz battles with a Go game server |
+| [Cadence](https://cadence.auragika.com/) | Notes, to-dos and routines in one place |
+| [Pebble](https://pebble.auragika.com/) | Shared and personal expenses |
+| [Grove](https://grove.auragika.com/) | A private space for family and close friends |
+| [Ripple](https://auragikaripple.netlify.app/) | Life goals broken into small steps |
+| [Inkwise](https://www.youtube.com/@InkWise-ra) | Hand-drawn explainers on YouTube |
+
+**AI and developer tools**
+
+| Project | What it is |
+|---|---|
+| [Claude Live](https://github.com/auragika/claude-live) | Every Claude Code session as a robot in a live town |
+| [oncall-agent](https://github.com/anuragdevon/oncall-agent) | An AI agent that investigates outages, measured against a single prompt |
+| [devon-rice](https://github.com/anuragdevon/devon-rice) | My Arch Linux and Hyprland desktop |
+
+**Backend in Go:** [API gateway](https://github.com/anuragdevon/api-gateway) · [Order](https://github.com/anuragdevon/order) · [Auth](https://github.com/anuragdevon/auth) · [NikWallet](https://github.com/anuragdevon/nikwallet) · [Shortify](https://github.com/anuragdevon/Shortify) · [Card game](https://github.com/anuragdevon/multiplayer_card_game) · [Game of Life](https://github.com/anuragdevon/conways_game_of_life)
+
+**All 69 projects:** [anuragkar.netlify.app/projects](https://anuragkar.netlify.app/projects/)
+
+<br/>
+
+---
+
 ## 〔 Tech Stack 〕
 
 <div align="center">
